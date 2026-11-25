@@ -31,5 +31,13 @@
     "historical medical diagrams",
     "digital humanities",
     "TEI"
+  ],
+  "doi": "10.5281/zenodo.24531828",
+  "identifiers": [
+    {
+      "type": "doi",
+      "value": "10.5281/zenodo.24531827",
+      "description": "Zenodo series DOI for all versions"
+    }
   ]
 }
