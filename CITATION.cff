@@ -1,0 +1,35 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "醫學小鑑集（RB00000871） / Igaku shōkanshū: Transcription Dataset",
+  "message": "If you use this dataset, cite this version and the source copy.",
+  "version": "0.1.0",
+  "date-released": "2026-11-25",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914",
+      "website": "https://github.com/poplolioi11"
+    }
+  ],
+  "url": "https://github.com/poplolioi11/igaku-shokanshu/releases/tag/v0.1.0",
+  "repository-code": "https://github.com/poplolioi11/igaku-shokanshu",
+  "abstract": "Igaku shōkanshū is a Japanese medical manuscript. A contents page numbered in red is followed by diagnostic material, pulse diagrams and entries organized by conditions. The manuscript combines kanji, katakana, red marks, diagrams and tables. It offers evidence for how Japanese medical manuscripts organized knowledge about the organs, diagnosis, conditions and remedies. This dataset uses 41 fixed images from the Fujikawa Collection, Kyoto University Main Library, record RB00000871. The main text is transcribed from 34 pages. The AI-reviewed JSON, TXT and TEI transcription records 950 unresolved comparison items from the primary review. A further 5 reading(s) flagged in supplemental review remain open. Full human collation is outstanding.",
+  "keywords": [
+    "日本醫學史",
+    "古籍寫本",
+    "和漢混寫",
+    "脈圖",
+    "病證目次",
+    "手稿圖表",
+    "朱筆",
+    "Japanese medical history",
+    "Japanese medical manuscripts",
+    "pulse diagrams",
+    "manuscript transcription",
+    "historical medical diagrams",
+    "digital humanities",
+    "TEI"
+  ]
+}
