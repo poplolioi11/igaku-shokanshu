@@ -1,4 +1,4 @@
-# 醫學小鑑集（RB00000871） / Igaku shōkanshū: Transcription Dataset
+# 醫學小鑑集(京都大學 RB00000871,寫本)轉錄 / Igaku shōkanshū: Transcription
 
 底本為京都大學附屬圖書館富士川文庫藏抄本 RB00000871，索書號 イ/52。京都大學附屬圖書館富士川文庫藏一冊和裝大本寫本。館目題為「医学小鑑集」，原前封題籤作「醫學小鑑集」，末題作「小鑑集終」。 [館目](https://rmda.kulib.kyoto-u.ac.jp/item/rb00000871) · [館藏 IIIF](https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00000871/manifest.json)
 
@@ -32,3 +32,13 @@ The two independent readings used the same fixed source images. Claude produced 
 曲宸宇（Chu, Chen-Yu）。2026。醫學小鑑集（RB00000871） / Igaku shōkanshū: Transcription Dataset。v0.1.0。資料集。 [固定發行](https://github.com/poplolioi11/igaku-shokanshu/releases/tag/v0.1.0) · [ORCID](https://orcid.org/0009-0003-9738-6914) · [版本 DOI](https://doi.org/10.5281/zenodo.24531828) · [系列 DOI](https://doi.org/10.5281/zenodo.24531827)
 
 `PACKAGE-SHA256SUMS.txt` 對應固定 v0.1.0 發行包。此頁與引用檔在 GitHub `main` 補列經公開讀回核對的 Zenodo DOI。
+
+<!-- ancient-archive-citation:start -->
+
+## 版本與封存
+
+固定版 v0.1.0 收錄 41 幅的 AI 輔助轉錄及逐項校讀紀錄。
+
+檔案完整性請依 [v0.1.0 固定發行包](https://github.com/poplolioi11/igaku-shokanshu/releases/tag/v0.1.0) 內附的校驗清單核對。
+
+<!-- ancient-archive-citation:end -->
