@@ -1,0 +1,60 @@
+{
+  "title": "醫學小鑑集",
+  "series": "10.5281/zenodo.24531827",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812477",
+  "source_zip_sha256": "d65a963845bf80189be0f8e793eea994de00dc226e0e424c1374e5028b8e7a42",
+  "source_document_sha256": "1daf725e46ecaa7293e3b94576a81e5d32480fcd99ef5461685bb106b6c22d26",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "entries": [
+    {
+      "id": "C001",
+      "source_image_sha256": "7255e5272ec007e324dfbf61b414fbcc108b691f5ba8a6fcf8e57ef71ff9f138",
+      "page": 33,
+      "unit": "p033-c027",
+      "position": {
+        "old": [
+          10,
+          11
+        ],
+        "new": [
+          10,
+          11
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "取",
+      "after": "聚",
+      "alternative": null,
+      "evidence": "積下取形底部連有數道左右分出的撇捺，同屬一個聚字。",
+      "review": "AI 定點回看，未經真人校訂"
+    },
+    {
+      "id": "C002",
+      "source_image_sha256": "7255e5272ec007e324dfbf61b414fbcc108b691f5ba8a6fcf8e57ef71ff9f138",
+      "page": 33,
+      "unit": "p033-c028",
+      "position": {
+        "old": [
+          32,
+          33
+        ],
+        "new": [
+          32,
+          33
+        ]
+      },
+      "decision": "採用",
+      "kind": "改字",
+      "before": "来",
+      "after": "本",
+      "alternative": null,
+      "evidence": "欄尾木形正中下方有短橫，無来上部的分點。",
+      "review": "AI 定點回看，未經真人校訂"
+    }
+  ]
+}

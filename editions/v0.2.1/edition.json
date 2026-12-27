@@ -1,0 +1,17 @@
+{
+  "title": "醫學小鑑集",
+  "series": "10.5281/zenodo.24531827",
+  "version": "0.2.1",
+  "source_doi": "10.5281/zenodo.24812477",
+  "source_zip_sha256": "d65a963845bf80189be0f8e793eea994de00dc226e0e424c1374e5028b8e7a42",
+  "source_document_sha256": "1daf725e46ecaa7293e3b94576a81e5d32480fcd99ef5461685bb106b6c22d26",
+  "editor": "曲宸宇 / Chu, Chen-Yu",
+  "orcid": "0009-0003-9738-6914",
+  "offset_basis": "zero-based Unicode codepoints, end-exclusive. Page number is the one-based index in the archived page list.",
+  "coverage": "AI targeted review of listed loci only. No human or expert review.",
+  "applied": 2,
+  "pending": 0,
+  "units": 1409,
+  "pages": 41,
+  "characters": 15095
+}
